@@ -1,0 +1,5 @@
+Exported: 2026-12-05 11:36 (laptop time)
+Broker server: ICMarketsSC-Demo
+Symbol: BTCUSD
+Point size: 0.01  (spread column is in points)
+Times are BROKER SERVER time (same clock as your gold files). BTC trades 7 days a week.
